@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorteo</title>
+</head>
+<body>
+
+    <h1>Sorteo Potros</h1>
+    <background-color: #fffeaa;>
+    <font-family: Arial, sans-serif;>
+
+    <form method="POST" action="/check">
+        <p>ingresa el premio total:<p>
+        <input type="number" name="premio"></p>
+
+        <p>ingresa primero numero con el que va a participar:<p>
+        <input type="number" name="n1"></p>
+
+        <p>ingresa el segundo numero con el que se va participar:<p>
+        <input type="number" name="n2"></p>
+
+        <p>ingresa el tercer numero con el que se va participar:<p>
+        <input type="number" name="n3"></p>
+
+        <button type="submit">enviar</button>
+    </form>
+
+    {% if message %}
+    <p>{{ message }}</p>
+    {% endif %}
+
+</body>
+</html>
